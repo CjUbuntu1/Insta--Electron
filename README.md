@@ -1,5 +1,1 @@
-#!/bin/bash
-
-nativefier www.instagram.com --name insta-electron
-
-exec "$@"
+Insta-Electron is an Electron version of Instagram created using Nativef
