@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Insta Electron
+Exec=insta-electron
+Icon=instagram
+StartupWMClass=insta-electron-nativefier-bcbafb
+Categories=Network;WebBrowser;
+Type=Application
+StartupNotify=true
+Terminal=false
+Comment=Unofficial Web app for Instagram

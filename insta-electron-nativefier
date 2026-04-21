@@ -1,0 +1,9 @@
+#!/bin/bash
+
+sudo snap install nativefier
+
+snap run nativefier www.instagram.com --name insta-electron
+
+cp insta-electron.desktop insta-electron-linux-x64
+
+tar -czvf insta-electron.tar.gz insta-electron-linux-x64
