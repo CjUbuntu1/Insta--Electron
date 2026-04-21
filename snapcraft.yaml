@@ -1,0 +1,35 @@
+name: insta-electron
+base: core24
+version: '2026-04-21'
+platforms:
+  amd64:
+    build-on: [amd64]
+    build-for: [amd64]
+summary: Unofficial Web app for Instagram
+description: |
+ Unofficial Web app for Instagram providing the desktop user experience you would expect on Ubuntu or any other Linux desktop
+grade: stable
+confinement: strict
+icon: instagram.svg
+
+apps:
+  insta-electron:
+    command: insta-electron --no-sandbox
+    desktop: insta-electron.desktop
+    extensions: [gnome]
+    plugs:
+      - audio-playback
+      - network
+      - network-bind
+      - screen-inhibit-control
+      - home
+      - removable-media
+
+plugs:
+  shared-memory:
+    private: true
+
+parts:
+  insta-electron-app:
+    plugin: dump
+    source: https://github.com/CjUbuntu1/insta-electron/releases/download/$SNAPCRAFT_PROJECT_VERSION/insta-electron.tar.gz
